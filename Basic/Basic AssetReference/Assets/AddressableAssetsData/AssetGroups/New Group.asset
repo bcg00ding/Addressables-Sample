@@ -15,11 +15,6 @@ MonoBehaviour:
   m_GroupName: New Group
   m_GUID: 7b9935d08521743c1b9e75fb477b8038
   m_SerializeEntries:
-  - m_GUID: a096d86a7ddd4487988c49861154f918
-    m_Address: Assets/Prefabs/Cylinder.prefab
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: dd140080c60be1440a371fbe033f9194
     m_Address: Assets/Materials/green.mat
     m_ReadOnly: 0

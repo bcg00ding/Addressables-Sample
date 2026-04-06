@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 9cf960d02dd8d8147bd9b571c4be92e8
   m_currentHash:
     serializedVersion: 2
-    Hash: 4bb2081aeb49ec57110badfc36c7cc8e
+    Hash: 00000000000000000000000000000000
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 1
   m_CatalogRequestsTimeout: 0
@@ -62,6 +62,7 @@ MonoBehaviour:
   m_GroupAssets:
   - {fileID: 11400000, guid: badef295bf5c5e04e8e6ed44b562c51d, type: 2}
   - {fileID: 11400000, guid: 4e078118064a54844ad99442d4134562, type: 2}
+  - {fileID: 11400000, guid: a4fdfea01f57c4be9b6e6fd04c7d176a, type: 2}
   - {fileID: 11400000, guid: c988550c1a7d9d84c91440ac8cbc22af, type: 2}
   m_BuildSettings:
     m_LogResourceManagerExceptions: 1
